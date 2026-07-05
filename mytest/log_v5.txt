@@ -1,0 +1,30 @@
+
+start train now, net version is v5
+
+start train now, net version is v5
+[1, 100] batch_loc_acc: [36867548/65536000] 56.26, seg_loss: 2.6049; batch_cls_acc: [435/1000] 43.50, cls_loss: 0.6987
+
+start train now, net version is v5
+[1, 100] batch_loc_acc: [39250587/65536000] 59.89, seg_loss: 2.5849; batch_cls_acc: [569/1000] 56.90, cls_loss: 0.6884
+[1, 200] batch_loc_acc: [43855012/65536000] 66.92, seg_loss: 2.4743; batch_cls_acc: [661/1000] 66.10, cls_loss: 0.6852
+[1, 300] batch_loc_acc: [43312439/65536000] 66.09, seg_loss: 2.4129; batch_cls_acc: [744/1000] 74.40, cls_loss: 0.6867
+
+start train now, net version is v5
+[1, 400] batch_loc_acc: [45307696/65536000] 69.13, seg_loss: 2.3237; batch_cls_acc: [568/1000] 56.80, cls_loss: 0.6884
+[1, 500] batch_loc_acc: [48284110/65536000] 73.68, seg_loss: 2.1468; batch_cls_acc: [674/1000] 67.40, cls_loss: 0.6770
+[1, 600] batch_loc_acc: [49674749/65536000] 75.80, seg_loss: 2.0474; batch_cls_acc: [629/1000] 62.90, cls_loss: 0.6667
+[1, 700] batch_loc_acc: [51026147/65536000] 77.86, seg_loss: 1.9252; batch_cls_acc: [645/1000] 64.50, cls_loss: 0.6764
+[1, 800] batch_loc_acc: [53798470/65536000] 82.09, seg_loss: 1.7507; batch_cls_acc: [681/1000] 68.10, cls_loss: 0.6453
+[1, 900] batch_loc_acc: [55519507/65536000] 84.72, seg_loss: 1.5285; batch_cls_acc: [649/1000] 64.90, cls_loss: 0.6508
+[1, 1000] batch_loc_acc: [55787139/65536000] 85.12, seg_loss: 1.4966; batch_cls_acc: [677/1000] 67.70, cls_loss: 0.6414
+[2, 100] batch_loc_acc: [56704763/65536000] 86.52, seg_loss: 1.3773; batch_cls_acc: [661/1000] 66.10, cls_loss: 0.6167
+[2, 200] batch_loc_acc: [56861299/65536000] 86.76, seg_loss: 1.3877; batch_cls_acc: [674/1000] 67.40, cls_loss: 0.6245
+[2, 300] batch_loc_acc: [57267337/65536000] 87.38, seg_loss: 1.3443; batch_cls_acc: [659/1000] 65.90, cls_loss: 0.5912
+
+start train now, net version is v5
+[1, 100] batch_loc_acc: [51323899/65536000] 78.31, seg_loss: 1.8868; batch_cls_acc: [554/1000] 55.40, cls_loss: 0.6671
+[2, 400] batch_loc_acc: [56894820/65536000] 86.81, seg_loss: 1.3902; batch_cls_acc: [675/1000] 67.50, cls_loss: 0.5850
+[2, 500] batch_loc_acc: [57100575/65536000] 87.13, seg_loss: 1.3459; batch_cls_acc: [720/1000] 72.00, cls_loss: 0.5876
+[2, 600] batch_loc_acc: [56117604/65536000] 85.63, seg_loss: 1.4196; batch_cls_acc: [660/1000] 66.00, cls_loss: 0.5921
+[2, 700] batch_loc_acc: [57714948/65536000] 88.07, seg_loss: 1.2589; batch_cls_acc: [675/1000] 67.50, cls_loss: 0.5646
+[2, 800] batch_loc_acc: [57896433/65536000] 88.34, seg_loss: 1.2083; batch_cls_acc: [700/1000] 70.00, cls_loss: 0.5552
